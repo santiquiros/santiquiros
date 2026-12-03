@@ -23,7 +23,7 @@ Ahora busco mi **primer empleo** como **técnico de sistemas / soporte** o **ana
 
 ## 🌐 Mis redes
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Santiago%20Quir%C3%B3s-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/TU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Santiago%20Quir%C3%B3s-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/santiagoquirosarenas)
 [![GitHub](https://img.shields.io/badge/GitHub-santiquiros-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=101010)](https://github.com/santiquiros)
 
 ---
@@ -35,11 +35,9 @@ Ahora busco mi **primer empleo** como **técnico de sistemas / soporte** o **ana
 ![GLPI](https://img.shields.io/badge/GLPI-33CCCC?style=for-the-badge&logoColor=white&labelColor=101010)
 ![VoIP](https://img.shields.io/badge/VoIP%20%2F%20IVR-7B3FF2?style=for-the-badge&logoColor=white&labelColor=101010)
 ![Clonezilla](https://img.shields.io/badge/Clonezilla-F58220?style=for-the-badge&logoColor=white&labelColor=101010)
-<!-- Añade aquí lo que domines de verdad, por ejemplo:
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black&labelColor=101010)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=101010)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-2C82C9?style=for-the-badge&logo=virtualbox&logoColor=white&labelColor=101010)
--->
 
 ---
 
