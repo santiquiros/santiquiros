@@ -3,9 +3,9 @@
 <!-- BANNER: sube tu imagen a img/banner.jpg y quita los comentarios de la línea siguiente -->
 <!-- ![Santiago Quirós - Sistemas y Ciberseguridad](img/banner.jpg) -->
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Santiago%20Quir%C3%B3s-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/TU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Santiago%20Quir%C3%B3s-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/santiagoquirosarenas)
 [![GitHub](https://img.shields.io/github/followers/santiquiros?style=for-the-badge&logo=github&logoColor=white&label=GitHub&labelColor=101010&color=7B3FF2)](https://github.com/santiquiros?tab=followers)
-[![Email](https://img.shields.io/badge/Email-TU--CORREO-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:TU-CORREO)
+[![Email](https://img.shields.io/badge/Email-squiare06@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:TU-CORREO)
 
 ---
 
