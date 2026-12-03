@@ -1,7 +1,7 @@
 # ¡Hola! Soy Santiago Quirós 👋
 
 <!-- BANNER: sube tu imagen a img/banner.jpg y quita los comentarios de la línea siguiente -->
-<!-- ![Santiago Quirós - Sistemas y Ciberseguridad](img/banner.jpg) -->
+![Santiago Quirós - Sistemas y Ciberseguridad](banner.webp) 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Santiago%20Quir%C3%B3s-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/santiagoquirosarenas)
 [![GitHub](https://img.shields.io/github/followers/santiquiros?style=for-the-badge&logo=github&logoColor=white&label=GitHub&labelColor=101010&color=7B3FF2)](https://github.com/santiquiros?tab=followers)
